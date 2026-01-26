@@ -1,1 +1,1 @@
-# test2
+simple crypto price tracker, a small web app that fetches real time crypto prices from a public api and displays them in a clean ui, built for fun to practice api integration and frontend basics using html css and javascript
